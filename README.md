@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/jxy162?tab=repositories"><b>仓库</b></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://github.com/jxy162/blog4mi"><b>晚安的博客</b></a>
+  <a href="http://www.jinxuanyi.cn"><b>晚安的博客</b></a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="https://music.163.com/#/song?id=1409311773"><b>网易云音乐</b></a>
 </p>
